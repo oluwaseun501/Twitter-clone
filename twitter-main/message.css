@@ -1,0 +1,272 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+ main{
+  display: flex;
+  max-width: 1150px;
+  gap: 8px;
+  cursor: pointer;
+  /* padding: 0px 50px; */
+  /* padding: 0px 60px; */
+  /* padding-left: 150px;
+  padding-right: 20px; */
+  margin: 0px auto;
+  /* overflow-x: hidden; */
+ 
+} 
+ .content-left{
+  /* line-height: 35px; */
+ width: 300px;
+ /* padding: 10px 0px 5px 90px; */
+ padding-top: 10px;
+ display: flex;
+ flex-direction: column;
+ gap: 10px;
+ height: 100vh;
+  
+/* border-right: 1px solid black;  */
+} 
+.hhhhhh{
+  color: black;
+  font-size: 16px;
+  font-weight: 100;
+  text-decoration: none;
+}
+.icon{
+  display: flex;
+  gap: 10px;
+ line-height: 40px;
+ width: 140px;
+ 
+}
+/* .bot:hover{
+ padding: 11px;
+ background-color: #cfd9de;
+ border-radius: 20px;
+} */
+.icon:hover{
+  padding: 1px 1.5px 1px 2px ;
+ background-color: #cfd9de;
+ border-radius: 20px;
+
+}
+ .tri{
+  font-size: 40px;
+}
+/* .content-middle{
+ width: 25%;
+ display: block;
+} */
+.bon{
+  font-size: 17px;
+}
+.tem{
+  padding: 5px 0px;
+  background-color: black;
+  color: white;
+  border-radius: 50%;
+}
+.b{
+   display: flex;
+gap: 20px;
+}
+
+.m{
+   display: flex; 
+    gap: 20px; 
+}
+.bot{
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ width: 150px;
+}
+.m{
+  position: relative;
+}
+.g{
+  /* display: flex; */
+  position: absolute;
+  top: 10%;
+  left: 15px;
+  background-color: red;
+  padding: 1.5px; 
+  color: white;
+  border-radius: 50%;
+  font-size: 9px;
+  transform: translate(-50%,-50%);
+} 
+.btn{
+  width: 200px;
+  border-radius: 25px;
+  padding: 12px 0px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-weight: 900;
+  cursor: pointer;
+}
+.kl{
+  display: flex;
+  justify-content: space-between;
+padding-top: 25px;
+position: relative;
+}
+.u{
+  display: flex;
+  gap: 10px;
+}
+.bl{
+  display: block;
+}
+.bl p{
+  font-size: 14px;
+}
+.p{
+  font-size: 18px;
+   height: 35px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-weight: bold;
+  width: 35px; 
+  border-radius: 50%; 
+  background-color: #8d6e63;
+  color: white;
+}
+.pack{
+  display: none;
+   /* position: absolute;
+  top: 60px;
+  left: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  color: black;
+  width: 250px;
+  z-index: 10; */ 
+  /* position: absolute; */
+}
+.pack p{
+  font-size: 14px;
+}
+.ko{
+  display: flex;
+  gap: 10px;
+background-color: white;
+}
+.po{
+  display: flex;
+  justify-content: space-between;
+ background-color: white;
+}
+.u{
+  display: block;
+ background-color: white;
+ border: none;
+}
+.u:hover{
+  padding: 10px;
+  /* background-color:rgb(207,217,222); */
+}
+.po:hover{
+  background-color:rgb(207,217,222);
+  padding: 10px;
+  border-radius: 20px;
+}
+.ko:hover{
+  background-color:rgb(207,217,222);
+}
+.u:focus-within .pack{
+  display: block;
+   margin-bottom: 30px;
+   background-color: white;
+   color: black;
+   text-align: start;
+   padding: 10px;
+   box-shadow: 1px 1px 2px gray;
+}
+.content-middle{
+  width: 400px;
+   height: 100vh; 
+  /* padding-top: 10px; */
+ border-left:1px solid black;
+ border-right: 1px solid;
+}
+
+.dlrop{
+  display: flex;
+  padding: 10px;
+  justify-content: space-between;
+}
+.cater{
+  display: flex;
+  gap: 15px;
+  font-weight: 500;
+}
+.treat{
+  display: flex;
+  position: relative;
+  padding: 0px 10px;
+}
+.mag{
+  position: absolute;
+  left: 14px;
+  bottom: 8px;
+ 
+}
+.ton{
+  font-size: 12px;
+  color: #88949d;
+  
+}
+.ppp input{
+ padding: 8px 19px;
+ width: 333px;
+  border-radius: 20px;
+  border: 1px solid #d1dbe0;
+  outline: #1d9bf0;
+  
+}
+.keg{
+  display: none;
+  padding: 20px;
+}
+.ppp:focus-within .keg{
+  display: block;
+}
+.keg p{
+  font-size: 11.5px;
+}
+.content-right{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+  height: 100vh;
+  /* padding: 0px 30px; */
+  width: 400px;
+}
+.content-right p{
+  /* width: 300px ; */
+  font-size: 14px;
+  padding-bottom: 20px;
+}
+.content-right h4{
+  font-size: 28px;
+  padding-bottom: 13px;
+}
+.cvn{
+  background-color: #1d9bf0;
+  color: white;
+  padding: 10px 15px;
+  width: 150px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: ;
+}
+.cvn:hover{
+  background-color: rgba(29,155,240,0.8);
+}

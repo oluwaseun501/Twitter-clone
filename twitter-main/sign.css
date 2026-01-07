@@ -1,0 +1,102 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.container{
+  background-color: white;
+  padding: 15px 50px;
+}
+.card{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.bbb{
+  font-size: 28px;
+}
+.tri{
+  font-size: 40px;
+}
+.lac{
+  margin: 25px;
+}
+.sign h3{
+  font-size: 34px;
+}
+.btn{
+  display: block;
+  padding-top: 20px;
+}
+.jay{
+  padding: 10px;
+  width: 300px;
+  border-radius: 25px;
+  cursor: pointer;
+  border: 1px solid #dfe1e4;
+  background-color: white;
+}
+.jay:hover{
+  background-color: black;
+  color: white;
+}
+.np{
+  text-align: center;
+  padding: 12px 0px;
+}
+input{
+  padding: 14px;
+  width: 270px;
+  border: 1px solid #dfe1e4;
+}
+.dip{
+  padding: 20px 0px;
+}
+.mmm{
+ padding: 8px;
+ background-color: black;
+ width: 300px;
+ border: 1px solid #dfe1e4;
+ color: white;
+ border-radius: 25px;
+ cursor: pointer;
+}
+.mmm:hover{
+  background-color: rgb(158, 155, 155);
+  color: black ;
+}
+.din{
+  padding-bottom: 15px;
+}
+.race{
+  padding: 10px ;
+  color: white;
+  background-color: black;
+   width: 300px;
+   border: 1px solid #dfe1e4;
+   border-radius: 25px;
+}
+.gg{
+  padding-top: 40px;
+}
+.gg p{
+   font-size: 15px;
+}
+.race:hover{
+  background-color: white;
+  color: black;
+}
+a{
+  text-decoration: none;
+  color: white;
+
+}
+/* a:hover{
+  color: black;
+} */
